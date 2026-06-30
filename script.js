@@ -17,7 +17,7 @@ let op2 = "";
 let operator = "";
 let op_pressed = false;
 
-function operate(op1, op1, operator) {
+function operate(num1, num2, operator) {
     switch (operator) {
         case "+":
             return sumNumbers(num1, num2);
@@ -100,12 +100,16 @@ buttons.addEventListener("click", (event) => {
             op_pressed=true;
             break;
         case "btn-enter":
-            let ans=operate(+op1,operator,+op2);
+            console.log(op1);
+            console.log(op2);
+            console.log(operator)
+            let ans=operate(+op1,+op2,operator);
             result.textContent=ans;
+            console.log(ans)
 
             break;
         case "btn-clear":
-
+            location.reload();
             break;
     }
     display.style.color="black";
